@@ -5,7 +5,7 @@ updates:
     schedule:
       interval: "weekly"
     groups:
-      rs:
+      cargo:
         patterns:
           - "*"
 
@@ -17,8 +17,6 @@ updates:
       frontend:
         patterns:
           - "*"
-        exclude-patterns:
-          - "vite-plus"
 
   - package-ecosystem: "github-actions"
     directory: "/"
