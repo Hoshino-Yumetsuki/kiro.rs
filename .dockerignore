@@ -1,6 +1,7 @@
 # Rust build artifacts
+# Cargo.lock must stay in the context: cargo-chef and `cargo build --locked`
+# both need it for reproducible dependency resolution.
 target/
-Cargo.lock
 
 # Node.js dependencies and build artifacts
 admin-ui/node_modules/
