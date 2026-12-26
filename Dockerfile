@@ -55,7 +55,7 @@ RUN --mount=type=cache,id=cargo-registry,target=/usr/local/cargo/registry \
     fi \
     && cp target/release/kiro-rs /app/kiro-rs
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
