@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Chef: shared toolchain + pinned cargo-chef.
-FROM rust:1.100-alpine AS chef
+FROM rust:1.101-alpine AS chef
 RUN apk add --no-cache musl-dev openssl-dev openssl-libs-static perl make g++
 RUN --mount=type=cache,id=cargo-registry,target=/usr/local/cargo/registry \
     --mount=type=cache,id=cargo-git,target=/usr/local/cargo/git \
@@ -55,7 +55,7 @@ RUN --mount=type=cache,id=cargo-registry,target=/usr/local/cargo/registry \
     fi \
     && cp target/release/kiro-rs /app/kiro-rs
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
