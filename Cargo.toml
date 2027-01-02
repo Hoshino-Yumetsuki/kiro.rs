@@ -25,7 +25,7 @@ tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 # claude-tokenizer 0.3.0 pins tokenizers ^0.20; keep 0.23 for future but
 # token.rs must use 0.20 via alias to match get_tokenizer() return type (fixes E0271)
-tokenizers = "0.23.1"
+tokenizers = "1.0.0"
 tokenizers_020 = { package = "tokenizers", version = "0.20.4" }
 anyhow = "1.0.102"
 http = "1.4.1"
